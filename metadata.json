@@ -1,0 +1,6 @@
+{
+  "name": "HireSure.agency",
+  "description": "A premium enterprise landing page for a background verification company.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
