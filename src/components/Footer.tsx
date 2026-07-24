@@ -1,4 +1,5 @@
-import { Facebook, Twitter, Linkedin, Instagram, ShieldCheck } from 'lucide-react';
+import { Facebook, Twitter, Linkedin, Instagram } from 'lucide-react';
+import Logo from './Logo';
 
 export default function Footer() {
   return (
@@ -7,10 +8,7 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 mb-16">
           <div className="col-span-2 lg:col-span-2">
             <div className="flex items-center gap-2 mb-6">
-              <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white">
-                <ShieldCheck size={20} strokeWidth={2.5} />
-              </div>
-              <span className="text-xl font-bold text-white tracking-tight">HireSure.agency</span>
+              <Logo variant="dark" />
             </div>
             <p className="text-sm leading-relaxed mb-6 max-w-xs">
               Enterprise-grade background verification platform enabling organizations to build trustworthy teams with compliance and confidence.
